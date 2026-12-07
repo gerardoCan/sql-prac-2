@@ -1,0 +1,34 @@
+{
+  "scenario": "hr-reports-rollups",
+  "name": "HR Reports II — Joins & Rollups",
+  "templateRepo": "coding-eval-test/scenario-hr-reports-rollups",
+  "projectPath": "db/queries",
+  "docsAllowList": [],
+  "categories": [
+    {
+      "category": "S1",
+      "points": 20,
+      "label": "S1 — Pay slip lines"
+    },
+    {
+      "category": "S2",
+      "points": 20,
+      "label": "S2 — Department payroll cost"
+    },
+    {
+      "category": "S3",
+      "points": 20,
+      "label": "S3 — Overtime watchlist"
+    },
+    {
+      "category": "B1",
+      "points": 20,
+      "label": "B1 — Department headcount is too high"
+    },
+    {
+      "category": "Regression",
+      "points": 20,
+      "label": "Regression — existing reports"
+    }
+  ]
+}

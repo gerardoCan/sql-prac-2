@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+addopts = "--strict-markers"
+testpaths = ["tests"]
+pythonpath = ["tests"]
+markers = [
+    "S1: story - pay slip lines",
+    "S2: story - department payroll cost",
+    "S3: story - overtime watchlist",
+    "B1: bug - department headcount is too high",
+    "Regression: existing reports that must keep working",
+]
